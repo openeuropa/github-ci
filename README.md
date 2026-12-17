@@ -15,7 +15,7 @@ Alongside the automated-test matrix, the workflow checks whether the root packag
 | Input | Type | Default | Description |
 |-------|------|---------|-------------|
 | `php_versions` | string | `'["8.3"]'` | JSON array of PHP versions to test |
-| `core_versions` | string | `'["~10.6.0", "~11.3.0", "~11.4.0"]'` | JSON array of Drupal core versions to test |
+| `core_versions` | string | `'["~10.6.0", "~11.4.0"]'` | JSON array of Drupal core versions to test |
 | `run_phpunit` | boolean | `true` | Whether to run PHPUnit tests |
 | `run_phpunit_batches` | boolean | `false` | Whether to run PHPUnit tests in parallel batches via the `toolkit:test-phpunit-batches` command |
 | `run_behat` | boolean | `false` | Whether to run Behat tests |
